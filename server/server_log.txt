@@ -1,0 +1,19 @@
+
+> jijian-server@1.0.0 dev
+> nodemon index.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node index.js`[39m
+MongoDB 连接成功
+服务器运行在 http://localhost:7001
+管理后台 API: http://localhost:7001/api/auth/login
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting child process[39m
+[32m[nodemon] starting `node index.js`[39m
+MongoDB 连接成功
+服务器运行在 http://localhost:7001
+管理后台 API: http://localhost:7001/api/auth/login
+^C^C
